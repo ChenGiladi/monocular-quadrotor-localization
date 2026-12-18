@@ -1,0 +1,434 @@
+{
+  "all": {
+    "n": 2988,
+    "scenes": 125,
+    "misses": 31,
+    "miss_scenes": 25,
+    "branches": {
+      "side": 422,
+      "front": 2554,
+      "arm": 12
+    },
+    "border_bright": 1351,
+    "border_recovered": 1668,
+    "outside_frustum": 1706,
+    "crosses_optical_plane": 40,
+    "conditional_scene_means_m": {
+      "support": 0.0469004633190327,
+      "face_width": 0.13004432836292626,
+      "box_censored": 0.1686625292891231,
+      "shadow_height": 0.14829133899294678,
+      "shadow_tree": 0.11513570799240987,
+      "depth": 0.2669601565477704
+    },
+    "median_error": 0.020259557581731813
+  },
+  "scaled_miss": {
+    "n": 31,
+    "scenes": 25,
+    "misses": 31,
+    "miss_scenes": 25,
+    "branches": {
+      "side": 24,
+      "front": 7
+    },
+    "border_bright": 7,
+    "border_recovered": 31,
+    "outside_frustum": 31,
+    "crosses_optical_plane": 12,
+    "conditional_scene_means_m": {
+      "support": 0.1704127222153988,
+      "face_width": 0.19360621951741058,
+      "box_censored": 0.19371494531079833,
+      "shadow_height": 0.1897678164378012,
+      "shadow_tree": 0.14433183549289627,
+      "depth": 0.26591915708953484
+    },
+    "median_error": 0.1529219797363236
+  },
+  "no_bright_touch": {
+    "n": 1637,
+    "scenes": 122,
+    "misses": 24,
+    "miss_scenes": 19,
+    "branches": {
+      "side": 295,
+      "front": 1337,
+      "arm": 5
+    },
+    "border_bright": 0,
+    "border_recovered": 317,
+    "outside_frustum": 375,
+    "crosses_optical_plane": 17,
+    "conditional_scene_means_m": {
+      "support": 0.0585458157752384,
+      "face_width": 0.11684476670504007,
+      "box_censored": 0.30102123261973046,
+      "shadow_height": 0.14974318243317553,
+      "shadow_tree": 0.09881351980552078,
+      "depth": 0.24990893802222508
+    },
+    "median_error": 0.013851788245022405
+  },
+  "near": {
+    "n": 202,
+    "scenes": 63,
+    "misses": 31,
+    "miss_scenes": 25,
+    "branches": {
+      "front": 113,
+      "side": 77,
+      "arm": 12
+    },
+    "border_bright": 150,
+    "border_recovered": 198,
+    "outside_frustum": 198,
+    "crosses_optical_plane": 40,
+    "conditional_scene_means_m": {
+      "support": 0.04019320026921305,
+      "face_width": 0.18776464655808445,
+      "box_censored": 0.1470352602858839,
+      "shadow_height": 0.17614247343136363,
+      "shadow_tree": 0.14890765005417952,
+      "depth": 0.3141842617983435
+    },
+    "median_error": 0.018364656726691568
+  },
+  "far": {
+    "n": 2786,
+    "scenes": 123,
+    "misses": 0,
+    "miss_scenes": 0,
+    "branches": {
+      "side": 345,
+      "front": 2441
+    },
+    "border_bright": 1201,
+    "border_recovered": 1470,
+    "outside_frustum": 1508,
+    "crosses_optical_plane": 0,
+    "conditional_scene_means_m": {
+      "support": 0.04744851997021842,
+      "face_width": 0.12651690886489275,
+      "box_censored": 0.17167339406543025,
+      "shadow_height": 0.146668922825944,
+      "shadow_tree": 0.11490706703686944,
+      "depth": 0.2660909753942158
+    },
+    "median_error": 0.020305253898083943
+  },
+  "behind": {
+    "n": 40,
+    "scenes": 36,
+    "misses": 12,
+    "miss_scenes": 12,
+    "branches": {
+      "side": 27,
+      "arm": 12,
+      "front": 1
+    },
+    "border_bright": 23,
+    "border_recovered": 40,
+    "outside_frustum": 40,
+    "crosses_optical_plane": 40,
+    "conditional_scene_means_m": {
+      "support": 0.06477510516859292,
+      "face_width": 0.331954675395345,
+      "box_censored": 0.3354455429314769,
+      "shadow_height": 0.31037436991390294,
+      "shadow_tree": 0.20968788849288952,
+      "depth": 0.4788229916728492
+    },
+    "median_error": 0.05610114504563189
+  },
+  "small_prediction": {
+    "n": 25,
+    "scenes": 19,
+    "misses": 17,
+    "miss_scenes": 14,
+    "branches": {
+      "side": 25
+    },
+    "border_bright": 8,
+    "border_recovered": 25,
+    "outside_frustum": 25,
+    "crosses_optical_plane": 19,
+    "conditional_scene_means_m": {
+      "support": 0.1169576874896237,
+      "face_width": 0.2254507642559784,
+      "box_censored": 0.257856699414275,
+      "shadow_height": 0.2254507642559784,
+      "shadow_tree": 0.1964197310607798,
+      "depth": 0.3516841792014843
+    },
+    "median_error": 0.11480622241327573
+  },
+  "some_extent_outside_image_pyramid": {
+    "n": 1706,
+    "scenes": 122,
+    "misses": 31,
+    "miss_scenes": 25,
+    "branches": {
+      "side": 422,
+      "front": 1272,
+      "arm": 12
+    },
+    "border_bright": 1331,
+    "border_recovered": 1648,
+    "outside_frustum": 1706,
+    "crosses_optical_plane": 40,
+    "conditional_scene_means_m": {
+      "support": 0.06354262356766678,
+      "face_width": 0.18700139162051324,
+      "box_censored": 0.2968208204910463,
+      "shadow_height": 0.18061610913871978,
+      "shadow_tree": 0.14513068289080575,
+      "depth": 0.35175640307985934
+    },
+    "median_error": 0.03543153383579478
+  },
+  "entirely_forward": {
+    "n": 2948,
+    "scenes": 125,
+    "misses": 19,
+    "miss_scenes": 16,
+    "branches": {
+      "side": 395,
+      "front": 2553
+    },
+    "border_bright": 1328,
+    "border_recovered": 1628,
+    "outside_frustum": 1666,
+    "crosses_optical_plane": 0,
+    "conditional_scene_means_m": {
+      "support": 0.046327574579306585,
+      "face_width": 0.12786918538730158,
+      "box_censored": 0.16684931602234507,
+      "shadow_height": 0.14655697872870602,
+      "shadow_tree": 0.11704921373680911,
+      "depth": 0.2643927321337287
+    },
+    "median_error": 0.02019500511804999
+  },
+  "whole_object_in_image_pyramid": {
+    "n": 1282,
+    "scenes": 90,
+    "misses": 0,
+    "miss_scenes": 0,
+    "branches": {
+      "front": 1282
+    },
+    "border_bright": 20,
+    "border_recovered": 20,
+    "outside_frustum": 0,
+    "crosses_optical_plane": 0,
+    "conditional_scene_means_m": {
+      "support": 0.01969717316742646,
+      "face_width": 0.022996532131096595,
+      "box_censored": 0.02625821290111724,
+      "shadow_height": 0.07511194647553712,
+      "shadow_tree": 0.06140534620798826,
+      "depth": 0.13479766233016077
+    },
+    "median_error": 0.011303999855308331
+  },
+  "front": {
+    "n": 2554,
+    "scenes": 117,
+    "misses": 7,
+    "miss_scenes": 7,
+    "branches": {
+      "front": 2554
+    },
+    "border_bright": 1217,
+    "border_recovered": 1254,
+    "outside_frustum": 1272,
+    "crosses_optical_plane": 1,
+    "conditional_scene_means_m": {
+      "support": 0.03847800065776089,
+      "face_width": 0.10066222110307708,
+      "box_censored": 0.09356766885292371,
+      "shadow_height": 0.12005639434539053,
+      "shadow_tree": 0.08651584100050445,
+      "depth": 0.21738378747700168
+    },
+    "median_error": 0.018625972842886408
+  },
+  "side": {
+    "n": 422,
+    "scenes": 104,
+    "misses": 24,
+    "miss_scenes": 19,
+    "branches": {
+      "side": 422
+    },
+    "border_bright": 127,
+    "border_recovered": 402,
+    "outside_frustum": 422,
+    "crosses_optical_plane": 27,
+    "conditional_scene_means_m": {
+      "support": 0.10008385638918446,
+      "face_width": 0.2668260772020394,
+      "box_censored": 0.7895394822985833,
+      "shadow_height": 0.2668260772020394,
+      "shadow_tree": 0.19921158354346902,
+      "depth": 0.47666287469265956
+    },
+    "median_error": 0.04778155222103647
+  },
+  "arm": {
+    "n": 12,
+    "scenes": 12,
+    "misses": 0,
+    "miss_scenes": 0,
+    "branches": {
+      "arm": 12
+    },
+    "border_bright": 7,
+    "border_recovered": 12,
+    "outside_frustum": 12,
+    "crosses_optical_plane": 12,
+    "conditional_scene_means_m": {
+      "support": 0.02466718184038805,
+      "face_width": 0.4806011241768202,
+      "box_censored": 0.41160849202093747,
+      "shadow_height": 0.4249779889535044,
+      "shadow_tree": 0.12633148758143223,
+      "depth": 0.3094205552246246
+    },
+    "median_error": 0.013159102871410413
+  },
+  "other": {
+    "n": 0,
+    "scenes": 0,
+    "misses": 0,
+    "miss_scenes": 0,
+    "branches": {},
+    "border_bright": 0,
+    "border_recovered": 0,
+    "outside_frustum": 0,
+    "crosses_optical_plane": 0,
+    "conditional_scene_means_m": {},
+    "median_error": null
+  },
+  "SO3_deviation_deg_min_median_p95_max": [
+    0.0,
+    0.544187354431072,
+    3.487932914027965,
+    8.14566554473818
+  ],
+  "largest_errors": [
+    {
+      "key": "diagonal_16.2",
+      "scene": "diagonal_16",
+      "z": 3.1979732663964286,
+      "zhat": 4.793794777275743,
+      "err": 1.8371238127447538,
+      "angular_deviation": 5.463424182102258,
+      "bright": false,
+      "recovered": false,
+      "outside": true,
+      "crosses": false,
+      "branch": "front",
+      "miss": false
+    },
+    {
+      "key": "lateral_04.1",
+      "scene": "lateral_04",
+      "z": 2.8391721974060053,
+      "zhat": 4.1715239615608075,
+      "err": 1.7574169195917657,
+      "angular_deviation": 7.016803218322635,
+      "bright": true,
+      "recovered": true,
+      "outside": true,
+      "crosses": false,
+      "branch": "front",
+      "miss": false
+    },
+    {
+      "key": "diagonal_10.0",
+      "scene": "diagonal_10",
+      "z": 2.5662111475734086,
+      "zhat": 3.3471623638194856,
+      "err": 0.9886493149064531,
+      "angular_deviation": 0.0,
+      "bright": false,
+      "recovered": true,
+      "outside": true,
+      "crosses": false,
+      "branch": "front",
+      "miss": false
+    },
+    {
+      "key": "diagonal_00.1",
+      "scene": "diagonal_00",
+      "z": 2.9538428107427026,
+      "zhat": 3.541871993699254,
+      "err": 0.7216956742262642,
+      "angular_deviation": 3.552788097685487,
+      "bright": false,
+      "recovered": true,
+      "outside": true,
+      "crosses": false,
+      "branch": "side",
+      "miss": false
+    },
+    {
+      "key": "diagonal_16.5",
+      "scene": "diagonal_16",
+      "z": 2.883309236515602,
+      "zhat": 3.5100459789994134,
+      "err": 0.7141148220259357,
+      "angular_deviation": 0.3985230029461498,
+      "bright": false,
+      "recovered": false,
+      "outside": false,
+      "crosses": false,
+      "branch": "front",
+      "miss": false
+    },
+    {
+      "key": "reverse_16.1",
+      "scene": "reverse_16",
+      "z": 3.0766393989955696,
+      "zhat": 3.5916981128210987,
+      "err": 0.6408688634983203,
+      "angular_deviation": 5.733922014613122,
+      "bright": false,
+      "recovered": true,
+      "outside": true,
+      "crosses": false,
+      "branch": "side",
+      "miss": false
+    },
+    {
+      "key": "lateral_12.1",
+      "scene": "lateral_12",
+      "z": 3.044715016122591,
+      "zhat": 3.587805447264704,
+      "err": 0.639048299925508,
+      "angular_deviation": 5.989600832540199,
+      "bright": false,
+      "recovered": false,
+      "outside": true,
+      "crosses": false,
+      "branch": "side",
+      "miss": false
+    },
+    {
+      "key": "lateral_27.2",
+      "scene": "lateral_27",
+      "z": 2.986752731426125,
+      "zhat": 3.4715948555348612,
+      "err": 0.5861561527158792,
+      "angular_deviation": 6.749130804010074,
+      "bright": false,
+      "recovered": false,
+      "outside": true,
+      "crosses": false,
+      "branch": "side",
+      "miss": false
+    }
+  ]
+}

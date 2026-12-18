@@ -1,0 +1,20 @@
+{
+ "model": {
+  "model_id": "depth-anything/Depth-Anything-V2-Metric-Outdoor-Small-hf",
+  "revision": "fd2c22027eaf20374204f14099b8341e1925ad39",
+  "acquisition_sha256": "26fbcee3e142a77858114793a2b4f5c572d91dd3725776db5e4bba40aee26d5c",
+  "image_size": 252,
+  "checkpoint_sha256": "ad065c77a7421ca55159a1f0db9433397a607690f2d76bb8a6fc54b1be7a3124",
+  "device": "cuda",
+  "precision": "float32_no_tf32",
+  "torch_version": "2.10.0+cu128",
+  "cuda_version": "12.8",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "deterministic_algorithms": true
+ },
+ "python": "3.12.3",
+ "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+ "cv": "4.13.0",
+ "numpy": "2.2.5",
+ "sklearn": "1.7.2"
+}
