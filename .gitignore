@@ -6,3 +6,7 @@ outputs/
 models/
 .DS_Store
 Thumbs.db
+private/
+experiments/field/
+/field/
+/MAV6D/

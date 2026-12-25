@@ -1,0 +1,36 @@
+{
+  "train_frames": 1556,
+  "fitted_radius_m": 0.15620175203419498,
+  "test": {
+    "images": 2988,
+    "observed": 125,
+    "mean_cm": {
+      "median_ray": 9.233541002281004,
+      "box_ray": 8.333637948295475,
+      "nominal_sphere": 155.18181307190045,
+      "fitted_sphere": 93.03573631563859
+    },
+    "over_44cm": {
+      "median_ray": 0,
+      "box_ray": 0,
+      "nominal_sphere": 1255,
+      "fitted_sphere": 2243
+    }
+  },
+  "replica": {
+    "images": 3897,
+    "observed": 158,
+    "mean_cm": {
+      "median_ray": 8.46799616051153,
+      "box_ray": 7.2123911599837855,
+      "nominal_sphere": 131.4607176116348,
+      "fitted_sphere": 87.87870358708757
+    },
+    "over_44cm": {
+      "median_ray": 0,
+      "box_ray": 0,
+      "nominal_sphere": 1564,
+      "fitted_sphere": 2985
+    }
+  }
+}

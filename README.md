@@ -1,8 +1,14 @@
 # Locating a crossing quadrotor with one camera
 
+[**התחלה מהירה בעברית · משימות, תוצאות צפויות והצעד הבא**](START_HERE_HE.md)
+
+[Visibility results](benchmarks/visibility/report.md) · [Run the new experiments](experiments/README.md) · [Recorded flight check](experiments/README.md) · [MAV6D data check](experiments/README.md#mav6d) · [Bench pilot](bench/README.md)
+
 How far away is the center of a drone when just one of its arms reaches the image edge? A full silhouette can give the wrong scale. This benchmark estimates the center from visible parts of a known red target and compares 15 methods on identical detections.
 
 **All 500 simulated episodes, camera calibration, reference positions, cached depth statistics and predictions are included.** The quick check runs offline with Python 3.12 alone. The CPU experiment starts with the supplied RGB frames and two saved depth statistics per detection. Neither route requires a simulator, a model download or a GPU.
+
+**New experiments.** After installing the pinned requirements below, run `python -B experiments/run.py` in the activated environment. It replays the fixed-ray diagnostic and controlled crops. The optional 1,514-frame DPJAIT check uses local data from the lab kit. The recorded video checks association only. The original 500 simulated episodes and 15-method comparison remain unchanged.
 
 ## First run
 
