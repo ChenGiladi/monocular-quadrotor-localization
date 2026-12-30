@@ -8,6 +8,7 @@ Counts of views include repeated crops of the same image.
 
 ## Read the results
 
+* [When to correct a partial observation](gate/README.md)
 * [Matched training and transfer tests](matched/README.md)
 * [Position estimates](ends/scores/position.csv), [paired estimates](ends/scores/paired.csv) and [detection coverage](ends/pnp/comparison.csv)
 * [Height control](height/scores/summary.csv) and [camera-specific depth control](dpj/outputs/height_check.csv)

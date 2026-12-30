@@ -1,0 +1,15 @@
+panel,action,views,candidate,applied,helpful,harmful,missed,avoided,correct
+balanced,choose_u,3157,1629,1557,1463,94,12,60,1523
+balanced,choose_z,3157,3157,2621,1980,641,252,284,2264
+projected,choose_u,271,44,34,28,6,0,10,38
+projected,choose_z,271,271,257,166,91,10,4,170
+systematic,choose_u,492,3,2,1,1,0,1,2
+systematic,choose_z,492,492,346,190,156,53,93,283
+100,choose_u,451,0,0,0,0,0,0,0
+100,choose_z,451,451,306,166,140,52,93,259
+75,choose_u,902,415,383,311,72,2,30,341
+75,choose_z,902,902,777,594,183,52,73,667
+50,choose_u,902,689,664,647,17,3,22,669
+50,choose_z,902,902,758,585,173,74,70,655
+25,choose_u,902,525,510,505,5,7,8,513
+25,choose_z,902,902,780,635,145,74,48,683
