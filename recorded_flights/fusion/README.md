@@ -25,9 +25,10 @@ python -B map_features.py da2 dp2 da3s da3m dpt jeveration
 python -B blend.py core da2 dp2 da3s da3m dpt jeveration
 python -B blend.py full da2 dp2 jeveration
 python -B screened.py
+python -B extra_pairs.py
 ~~~
 
-The last command needs the parent gate manifest and independent readings after the gate runs. It reuses all three full fits and breaks the 271 crossing results down by agreement on visual interruption. The remaining group includes uncertainty and disagreement.
+The last two commands need the parent gate manifest, independent readings and the output of the gate evaluation. They use all three full fits. Screened results break down the 271 crossings by agreement on visual interruption. Extra pairs also compare the fusion and depth-only models to uncorrected estimates. The remaining group includes uncertainty and disagreement.
 
 The map-only depth model uses a shared foreground and ray plus aircraft type. The shape model is the earlier fixed correction. Joint adds 13 map measurements to 32 silhouette and camera features. Fusion estimates the benefit of moving toward the joint depth from four flight-held-out folds. Half assigns weight 0.5. Separate is the earlier two-action gate. Each row reports errors in cm. Filter delta to fusion-shape to read one row per model and panel. Negative differences favor the first method. A blank native cell means the output has no direct conversion to meters. Static intervals resample 41 whole flights 20,000 times. Repeated crops contribute within their source image.
 
