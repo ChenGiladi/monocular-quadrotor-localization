@@ -1,0 +1,9 @@
+air,width,originals,raw,trained,sil
+mavic2,0.25,99,0,0,97
+mavic2,0.5,99,0,0,99
+mavic2,0.75,99,1,1,99
+mavic2,1.0,99,32,28,99
+phantom4,0.25,99,0,0,97
+phantom4,0.5,99,0,0,99
+phantom4,0.75,99,1,1,99
+phantom4,1.0,99,7,10,99

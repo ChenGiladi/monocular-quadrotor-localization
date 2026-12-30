@@ -1,0 +1,5 @@
+numpy==2.5.5
+opencv-python==5.0.0.93
+ezc3d==1.7.3
+py7zr==1.1.5
+scipy==1.18.1

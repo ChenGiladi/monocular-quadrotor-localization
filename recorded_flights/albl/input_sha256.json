@@ -1,0 +1,22 @@
+{
+  "dataset5/pose/fused_pose.txt": "7b31981b7488b3640d7ed909a6121a09c02668359dde0672e791bec46c162757",
+  "dataset5/camera-locations/campos.txt": "f6f34b4f1fc99ba65a18e3f9753d5ade2d9f0e84bcedc9737ce1af0a56ce3db3",
+  "dataset5/videos/cam0/cam0_frame_ts.txt": "0a60dc3ac1ee97330c23eec9e44dbc76f66312f14871c18d8757dbd2368aa570",
+  "dataset5/videos/cam1/cam1_frame_ts.txt": "76d7574db2227bb8b3a0644959446c4fb305045c3801b13e91f16e00d00d2ea5",
+  "dataset5/videos/cam2/cam2_frame_ts.txt": "2eccbb350dde44aff1c7bf37d8c77214749c3414e8dbce09b6a66d4a9f52d8f2",
+  "dataset5/videos/cam3/cam3_frame_ts.txt": "4d1b47e3257d3d81c89794b79bcdba2cfe7da7107b58b42b508e2ed1f164b780",
+  "dataset5/videos/cam4/cam4_frame_ts.txt": "0573f638bf61267e4422cb5c90cd49f55ce332ec66ca0c012fa918f806bf28ff",
+  "dataset5/videos/cam5/cam5_frame_ts.txt": "7492cf2c6b8fd220297eaa0e792938dd9c90bdd5f62db0e440927be613abc592",
+  "dataset3/detections/cam0.txt": "51ed40d29a5fc100d9098a806ae905156c2d31140becce9870294e3dd2afc4e7",
+  "dataset3/detections/cam1.txt": "1c4ccf12db63b918dadca657e5308856646c9d63088ab849a439824a102c5a6e",
+  "dataset3/detections/cam2.txt": "0b8de8d617f4068d57b61249a5249bce990c9b5d109f6b3565eeda1db8a6c4e4",
+  "dataset3/detections/cam3.txt": "e86fd497626cf4ef253544c958f165508bbd7abd6f94bffe339c1fcd0a8f661a",
+  "dataset3/detections/cam4.txt": "0977dc8699b52b5305463f5c196451471a365c0d8a53d09d777a7fbe70f22b4d",
+  "dataset3/detections/cam5.txt": "2d55ae578fd9703bb1f76f2a01bc418046bc23a4fbd0eb8e52f522da1409e4ff",
+  "dataset3/cam0.jpg": "3f32a188f08164710e66481a883c38f621062e239e5b1832e5181d8cc42260ec",
+  "dataset3/cam1.jpg": "44110040d8b62698116b178e722b3cf7bc84d096b45acccbb13e2358a84eeb2d",
+  "dataset3/cam2.jpg": "e190e516f5b1be126f41961bca7fc5345eee8db056cce2bb23b905f516ca0fa3",
+  "dataset3/cam3.jpg": "236fefae1b516819c302c0781e145f9dff5146f5494295d57bc87a28e29c6983",
+  "dataset3/cam4.jpg": "d0cec4ba0d07ee49ce431dff78784f7cea857a23011f3242982dcdce4314f008",
+  "dataset3/cam5.jpg": "21b1d161b7ecdaf958a4ccae4ca27046c819ad5898c6def34ae898b444d0ef83"
+}

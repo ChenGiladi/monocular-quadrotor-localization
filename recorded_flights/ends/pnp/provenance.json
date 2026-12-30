@@ -1,0 +1,29 @@
+{
+  "official_page": "https://mrs.fel.cvut.cz/agile-uav-estimation",
+  "source": "https://github.com/anonymiros-bot/YOLOv5-6D-Pose",
+  "commit": "0a24667ae94a4fb0851f7bdfd6bcf1a394f25a1e",
+  "files": {
+    "setup_weights.sh": "224c4fea2213f3850ddc36c78d96069adab23c1852b08862e19d3541c0434268",
+    "pnp_eval_all_real_mavic2.py": "0e65eb857ea5911ede137a02fbce500c02ab5e62ea86e51a56c1a8c3fcc7bdfa",
+    "pnp_eval_all_real_phantom4.py": "f94f47ad141e207a6ceb00c47f4d7352848f69496d03f808f095abf958ba37c6",
+    "models/yolo.py": "0d8fa26d1d42654d3730b0f30c35d2d6597f3b9489ec8b558b1e5152a5d30e89",
+    "models/common.py": "6a2ee05f1ba2372c8b64a2eb77338fdee574104435f093635f95651f5028bc41",
+    "models/yolov5x_6dpose_bifpn.yaml": "d3da782b1df886d4b446191fc4e8078ec46f6a65f8be078a4fc6fea61c7c4a11",
+    "models/experimental.py": "bc8c6ea8934ca364681b24ca358e295d0c0d18c17a455b5a2bcfb433a3d47a16",
+    "utils/general.py": "149b71d3210915c4b87efb92c3c1c5e8cd865b711aeef19200a02d9247db88d6",
+    "utils/datasets.py": "ade6ea7347b2ab3650ef9d3ab9a0e3f5ea8e564d892fd2ff6a3ad928892bb96c",
+    "utils/pose_utils.py": "32e3b6bb8368d7b43c653c220afbaa1e13c9de7710b6cc468ced396cf83bce40"
+  },
+  "weights": {
+    "mavic2": {
+      "file": "runs/train/mavic2/weights/best.pt",
+      "size": 195916578,
+      "sha256": "4d9b03f4900171d7067c3ad0e5fd5a087a7d5ddd6fb4fad92a1dd8b7d026dcd6"
+    },
+    "phantom4": {
+      "file": "runs/train/phantom4/weights/best.pt",
+      "size": 1173448681,
+      "sha256": "cecef6178e1786ace6e619e5c39a89fbbc760ad3279c4d23c0ea929ad349188a"
+    }
+  }
+}
