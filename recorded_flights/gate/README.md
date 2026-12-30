@@ -39,3 +39,12 @@ python -B gate/plot.py
 ~~~
 
 The 46 fitting flights, 26 background donors and 41 test flights are disjoint for the silhouette analysis. The last group had contributed backgrounds to the earlier study. All six plates were rebuilt. Four-fold predictions used to train the decisions exclude each fitting flight from its candidate models. The known side used to generate each intervention and the reference positions are unavailable to the predictor. The new outputs use the original optical center convention, an equal-flight mean and 20,000 paired draws with seed 301226. Only the balanced panel was designated primary. The unmodified crossings, the outdoor association check and the extra corner-model fit are diagnostic. Different reference conventions preclude averaging errors across datasets.
+
+## Additional diagnostic comparisons
+
+[Depth controls](results/controls.csv) hold the viewing ray fixed. Each contrast gives the comparator error minus the crop-trained error on that ray in cm. [Position components](results/decomposition.csv) separate distance to the ray from absolute error along it. Run `python -B gate/controls.py` after evaluation.
+
+[Visibility](results/visibility.csv) and [agreement](results/agreement.csv) use two visual classifications of the 271 projected crossings. These are two independent runs of a vision-language model with different image orders, blind to predictions. Both saw downsampled full frames. They do not constitute human annotation or calibrated ground truth. To display the same panels offline, run `python -B gate/visibility.py --sheets` after obtaining the MAV6D images. Each panel has twelve numbered frames except the last (seven). A positive requires the frame boundary to interrupt the body, arm, motor housing or landing gear. Blades alone do not count. Use Y, N and U for yes, no and uncertain. The study measurements archive contains the original two readings in `gate/readings.csv`. To generate separate readings use one CSV row per sheet with columns `sheet,R,S` and one uninterrupted letter string per display order. The archived panel scores are only reproducible with the original readings.
+
+Run `python -B gate/visibility.py` after `gate/evaluate.py` and pose inference. The reported `diff` is selective minus both in cm. `err0` and `err1` use the released and adapted corner models for context. These test flights are on the training side of the released model. The screen and depth controls are exploratory. They did not change any fitted rule or the primary comparison.
+
